@@ -11,3 +11,31 @@ body {
   min-height: 100vh;
   padding: 20px;
 }
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 50px;
+  gap: 20px;
+}
+
+nav ul a {
+  text-decoration: none;
+  color: #c46262;
+  font-weight: bold;
+}
+
+nav ul a:hover {
+  text-decoration: underline;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+p {
+  text-align: center;
+  margin-bottom: 20px;
+}
