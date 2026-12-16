@@ -3,42 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About | Samarth &amp; Partner</title>
+  <title>About</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <nav>
-      <a class="brand" href="index.html">DevPair</a>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a class="active" href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="about.html" class="active">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
 
-  <main class="container">
-    <section class="hero">
-      <span class="badge">Our Team</span>
-      <h1>About Our Collaboration</h1>
-      <p>Computer Science students practicing real-world Git workflows, clean commit history, and static site deployment.</p>
-    </section>
+  <main class="wrap">
+    <h1>About Us</h1>
+    <p class="subtitle">Practicing commits, pulls, and working on separate files without conflicts.</p>
 
-    <section class="grid">
-      <article class="card">
-        <h3>Samarth (Student A)</h3>
-        <p>Focused on page architecture, semantic markup, and repository setup.</p>
-      </article>
-      <article class="card">
-        <h3>Partner (Student B)</h3>
-        <p>Focused on visual hierarchy, responsive CSS layout, and documentation.</p>
-      </article>
-    </section>
+    <div class="cards">
+      <div class="card">
+        <h2>Student A</h2>
+        <p>Worked on the HTML pages.</p>
+      </div>
+      <div class="card">
+        <h2>Student B</h2>
+        <p>Worked on the CSS and README.</p>
+      </div>
+    </div>
   </main>
 
   <footer>
-    <p>Built collaboratively with Git &amp; GitHub &bull; 2026</p>
+    <p>Git collaboration exercise &bull; 2026</p>
   </footer>
 </body>
 </html>
