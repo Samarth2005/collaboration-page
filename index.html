@@ -1,19 +1,52 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <title>Our Profile Page</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Samarth &amp; Partner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
     <nav>
+      <a class="brand" href="index.html">DevPair</a>
       <ul>
-        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
-    <h1>Hello, we are Samarth and Samarth</h1>
-    <p>This page was built together using Git and GitHub.</p>
-  </body>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">Git Collaboration Exercise</span>
+      <h1>Hello, we are Samarth &amp; Partner</h1>
+      <p>We built this multi-page site together using Git branching, commits, pulls, and GitHub Pages.</p>
+      <div class="actions">
+        <a class="btn primary" href="about.html">Meet the Team</a>
+        <a class="btn secondary" href="contact.html">Get in Touch</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h3>Student A — Structure</h3>
+        <p>Built semantic HTML5 templates and multi-page navigation across three connected pages.</p>
+      </article>
+      <article class="card">
+        <h3>Student B — Styling</h3>
+        <p>Designed a responsive dark-mode layout, card grid, and clean typography in CSS.</p>
+      </article>
+      <article class="card">
+        <h3>GitHub Workflow</h3>
+        <p>Collaborated asynchronously with descriptive commits and zero merge conflicts.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built collaboratively with Git &amp; GitHub &bull; 2026</p>
+  </footer>
+</body>
 </html>
